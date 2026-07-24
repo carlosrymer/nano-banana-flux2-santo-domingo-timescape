@@ -266,5 +266,60 @@
     "h": 609,
     "license": "CC BY 2.0",
     "bytes": 233140
+  },
+  {
+    "file": "aerial-mouth-c.jpg",
+    "query": "Santo Domingo Este Ozama aerial",
+    "title": "File:Aerial view SDE & Fortaleza Ozama CCSD 09 2019 0078.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Aerial_view_SDE_%26_Fortaleza_Ozama_CCSD_09_2019_0078.jpg/1920px-Aerial_view_SDE_%26_Fortaleza_Ozama_CCSD_09_2019_0078.jpg",
+    "mime": "image/jpeg",
+    "w": 1600,
+    "h": 1067,
+    "license": "CC BY-SA 4.0",
+    "bytes": 866793
+  },
+  {
+    "file": "arch-calle-las-damas.jpg",
+    "query": "Calle Las Damas Santo Domingo",
+    "title": "File:Calle las Damas, Santo Domingo, Zona Colonial.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Calle_las_Damas%2C_Santo_Domingo%2C_Zona_Colonial.jpg/1920px-Calle_las_Damas%2C_Santo_Domingo%2C_Zona_Colonial.jpg",
+    "mime": "image/jpeg",
+    "w": 1600,
+    "h": 1200,
+    "license": "CC0",
+    "bytes": 973027
+  },
+  {
+    "file": "arch-casas-reales.jpg",
+    "query": "Museo de las Casas Reales Santo Domingo",
+    "title": "File:Dominican Republic, Santo Domingo, Museo de las Casas Reales (patio).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Dominican_Republic%2C_Santo_Domingo%2C_Museo_de_las_Casas_Reales_%28patio%29.jpg/1920px-Dominican_Republic%2C_Santo_Domingo%2C_Museo_de_las_Casas_Reales_%28patio%29.jpg",
+    "mime": "image/jpeg",
+    "w": 1600,
+    "h": 900,
+    "license": "CC BY-SA 4.0",
+    "bytes": 852950
+  },
+  {
+    "file": "arch-colonial-rooftops.jpg",
+    "query": "Ciudad Colonial Santo Domingo street",
+    "title": "File:Santo Domingo - Ciudad Colonial 2591.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Santo_Domingo_-_Ciudad_Colonial_2591.jpg/1920px-Santo_Domingo_-_Ciudad_Colonial_2591.jpg",
+    "mime": "image/jpeg",
+    "w": 1600,
+    "h": 2507,
+    "license": "CC BY-SA 4.0",
+    "bytes": 974130
+  },
+  {
+    "file": "arch-colonial-arch.jpg",
+    "query": "colonial architecture Santo Domingo Zona Colonial",
+    "title": "File:Zona Colonial - Santo Domingo, Dominican Republic.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Zona_Colonial_-_Santo_Domingo%2C_Dominican_Republic.jpg",
+    "mime": "image/jpeg",
+    "w": 1200,
+    "h": 800,
+    "license": "CC BY 2.0",
+    "bytes": 1322644
   }
 ]
