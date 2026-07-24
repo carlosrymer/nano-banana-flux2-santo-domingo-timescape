@@ -18,7 +18,7 @@
   // Bump IMG_VERSION whenever the images are regenerated — the query string busts the
   // browser/CDN cache (GitHub Pages serves images with a 10-minute max-age) so viewers
   // always get the current render instead of a stale cached one.
-  var IMG_VERSION = '3';
+  var IMG_VERSION = '4';
   var imgPath = function (model, id) { return 'images/' + model + '/' + id + '.jpg?v=' + IMG_VERSION; };
 
   var el = {

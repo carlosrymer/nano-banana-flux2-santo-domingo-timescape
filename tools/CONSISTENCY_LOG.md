@@ -28,3 +28,14 @@ Same anchor + identical per-era prompt to both models. Seed 7 for FLUX.
 - flux · era 10 democracy-urban-explosion (1992) · 2306KB · 38s
 - flux · era 11 new-millennium (2009) · 2359KB · 36s
 - flux · era 12 modern-megacity (2024) · 2489KB · 42s
+- nanobanana · era 9 upheaval-concrete-boom (1965) · 3250KB · 24s
+- flux · era 9 upheaval-concrete-boom (1965) · 2405KB · 57s
+- nanobanana · era 11 new-millennium (2009) · 3241KB · 24s
+- flux · era 11 new-millennium (2009) · 2519KB · 40s
+
+## Per-era fix (v4): Upheaval (1965) & New Millennium (2009)
+Both eras had drifted — their prompts named a bridge/metro viaduct (which is actually UPRIVER,
+behind the fixed vantage), so both models reoriented to look upriver at the bridge instead of
+south to the open sea (New Millennium also mirrored). Rewrote those two prompts to reinforce the
+south-facing vantage (Fortaleza/Colonial Zone on the right, open Caribbean ahead) and to forbid a
+bridge spanning the river. Regenerated just those two eras for both models; now consistent.
