@@ -15,6 +15,8 @@ for (const model of ["nanobanana", "flux"]) {
   const dir = join(ROOT, "images", model);
   for (const f of readdirSync(dir).filter((x) => /\.jpg$/i.test(x))) {
     const p = join(dir, f);
+    // Skip already-optimized files (avoids re-compressing on partial regenerations).
+    if (statSync(p).size < 800_000) continue;
     const b64 = readFileSync(p).toString("base64");
     before += statSync(p).size;
     const out = await page.evaluate(async ({ b64, MAXW, Q }) => {
