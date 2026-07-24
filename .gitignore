@@ -1,0 +1,15 @@
+node_modules/
+_site/
+.DS_Store
+
+# transient generation stdout logs
+tools/kimi/outputs/gen-era-*.log
+
+# QA screenshots
+tools/app-*.png
+tools/shot*.mjs
+
+# reference-image binaries (provenance kept in references/manifest.json; re-fetch via tools/fetch-refs.mjs)
+references/*.jpg
+references/*.png
+anchor/anchor-cand-*.jpg
