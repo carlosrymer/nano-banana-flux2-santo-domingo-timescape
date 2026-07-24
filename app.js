@@ -15,7 +15,11 @@
   var MODELS = { nanobanana: 'Nano Banana Pro', flux: 'FLUX 2' };
   var CONF = { high: 'Documented', moderate: 'Partly documented', low: 'Reconstructed' };
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
-  var imgPath = function (model, id) { return 'images/' + model + '/' + id + '.jpg'; };
+  // Bump IMG_VERSION whenever the images are regenerated — the query string busts the
+  // browser/CDN cache (GitHub Pages serves images with a 10-minute max-age) so viewers
+  // always get the current render instead of a stale cached one.
+  var IMG_VERSION = '3';
+  var imgPath = function (model, id) { return 'images/' + model + '/' + id + '.jpg?v=' + IMG_VERSION; };
 
   var el = {
     sceneA: $('scene-a'), sceneB: $('scene-b'), cmp: $('compare-layer'), divider: $('compare-divider'),
