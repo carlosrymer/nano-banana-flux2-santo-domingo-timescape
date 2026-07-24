@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Santo Domingo · Photoreal Timescape — Nano Banana Pro vs FLUX 2</title>
+<meta name="description" content="A photorealistic, temporally-consistent image timeline of Santo Domingo at the mouth of the Ozama River (1450–2024), reconstructed from one fixed vantage by two frontier image models — Nano Banana Pro (Google) and FLUX 2 (Black Forest Labs) — shown head to head.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230e1c26'/%3E%3Cpath d='M3 22c5 0 5-3 10-3s5 3 10 3 5-3 6-3' fill='none' stroke='%23e8c37a' stroke-width='2'/%3E%3Crect x='13' y='8' width='6' height='9' fill='%23c9b48a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#scrubber-region">Skip to timeline</a>
+
+<header class="site-header">
+  <div class="brand">
+    <p class="brand-kicker">A photoreal time machine · two frontier models, head to head</p>
+    <h1 class="brand-title">Santo Domingo <span class="brand-accent">Timescape</span></h1>
+    <p class="brand-vantage">One fixed drone vantage at the mouth of the Ozama River · 1450 → 2024</p>
+  </div>
+</header>
+
+<main class="layout">
+  <section class="stage-column" aria-label="Scene and timeline">
+
+    <div class="viewbar" role="group" aria-label="Which model to view">
+      <span class="viewbar-label">View</span>
+      <div class="segmented" id="view-toggle">
+        <button type="button" data-view="nanobanana" class="is-active" aria-pressed="true"><span class="dot dot-nb"></span>Nano Banana Pro</button>
+        <button type="button" data-view="flux" aria-pressed="false"><span class="dot dot-fx"></span>FLUX 2</button>
+        <button type="button" data-view="compare" aria-pressed="false"><span class="wipe-glyph" aria-hidden="true">◧</span>Compare</button>
+      </div>
+    </div>
+
+    <figure id="stage" class="stage" aria-label="Photoreal scene of the Ozama river mouth">
+      <div class="stage-frame">
+        <img id="scene-a" class="scene-layer is-front" alt="">
+        <img id="scene-b" class="scene-layer" alt="" aria-hidden="true">
+        <img id="compare-layer" class="scene-layer compare-layer" alt="" aria-hidden="true" hidden>
+        <div id="compare-divider" class="compare-divider" role="slider" tabindex="0"
+             aria-label="Compare divider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" hidden>
+          <span class="divider-handle" aria-hidden="true">◂▸</span>
+        </div>
+
+        <div class="stage-hud">
+          <p class="hud-year"><span id="year-readout">1450</span></p>
+          <p class="hud-era" id="era-readout">—</p>
+        </div>
+        <p class="model-tag" id="model-tag"><span class="dot dot-nb" id="model-tag-dot"></span><span id="model-tag-text">Nano Banana Pro</span></p>
+        <p class="model-tag model-tag-b" id="model-tag-b" hidden><span class="dot dot-fx"></span>FLUX 2</p>
+        <p id="narration" class="narration" aria-live="polite"></p>
+      </div>
+      <figcaption class="visually-hidden">A photorealistic aerial scene that changes as you move through time.</figcaption>
+    </figure>
+
+    <div class="scrubber-region" id="scrubber-region">
+      <button type="button" id="btn-prev" class="step-btn" aria-label="Previous era"><span aria-hidden="true">←</span> Prev</button>
+      <div class="scrubber-main">
+        <label class="visually-hidden" for="scrubber">Timeline, 1450 to 2024</label>
+        <input type="range" id="scrubber" min="1450" max="2024" step="1" value="1450" aria-describedby="scrubber-status">
+        <div id="scrubber-ticks" class="ticks" role="group" aria-label="Era stops"></div>
+        <p id="scrubber-status" class="visually-hidden" aria-live="polite"></p>
+      </div>
+      <button type="button" id="btn-next" class="step-btn" aria-label="Next era">Next <span aria-hidden="true">→</span></button>
+    </div>
+
+    <section id="sparklines" class="sparklines" aria-label="Change across the eras">
+      <h2 class="section-title">Change across the centuries</h2>
+      <div class="spark-grid">
+        <figure class="spark" data-metric="treeCover">
+          <figcaption><span class="spark-swatch sw-tree"></span>Tree &amp; green cover <span class="spark-trend">↓</span></figcaption>
+          <svg id="spark-trees" viewBox="0 0 320 64" role="img" aria-label="Relative green cover across eras, declining"><polyline class="spark-line"></polyline><g class="spark-dots"></g></svg>
+        </figure>
+        <figure class="spark" data-metric="builtArea">
+          <figcaption><span class="spark-swatch sw-built"></span>Built-up area <span class="spark-trend">↑</span></figcaption>
+          <svg id="spark-built" viewBox="0 0 320 64" role="img" aria-label="Relative built-up area across eras, rising"><polyline class="spark-line"></polyline><g class="spark-dots"></g></svg>
+        </figure>
+        <figure class="spark" data-metric="population">
+          <figcaption><span class="spark-swatch sw-pop"></span>Population <span class="spark-trend">↑</span></figcaption>
+          <svg id="spark-pop" viewBox="0 0 320 64" role="img" aria-label="Relative population across eras, rising"><polyline class="spark-line"></polyline><g class="spark-dots"></g></svg>
+        </figure>
+      </div>
+      <p class="spark-note" id="metrics-note">Normalized relative estimates for visual comparison — not precise figures.</p>
+    </section>
+  </section>
+
+  <aside class="info-column" aria-label="Era information">
+    <section class="era-head">
+      <div class="era-head-top">
+        <h2 id="era-title" class="era-title">—</h2>
+        <p id="era-years" class="era-years">—</p>
+      </div>
+      <div class="confidence" id="confidence-badge" data-level="high" tabindex="0" aria-describedby="confidence-reason">
+        <span class="confidence-dot" aria-hidden="true"></span>
+        <span id="confidence-label">Documented</span>
+        <span class="confidence-tip" role="tooltip" id="confidence-reason"></span>
+      </div>
+      <p id="era-summary" class="era-summary"></p>
+    </section>
+
+    <section id="panels" class="panels" aria-label="Era themes in depth">
+      <details class="panel" data-panel="landscape" open><summary><span class="panel-glyph" aria-hidden="true">⛰</span> Landscape</summary><div class="panel-body"></div></details>
+      <details class="panel" data-panel="hydrology"><summary><span class="panel-glyph" aria-hidden="true">≈</span> The river</summary><div class="panel-body"></div></details>
+      <details class="panel" data-panel="built"><summary><span class="panel-glyph" aria-hidden="true">⌂</span> Built environment</summary><div class="panel-body"></div></details>
+      <details class="panel" data-panel="people"><summary><span class="panel-glyph" aria-hidden="true">✦</span> People</summary><div class="panel-body"></div></details>
+    </section>
+
+    <details id="sources-drawer" class="sources-drawer">
+      <summary id="sources-toggle"><span class="sources-count" aria-hidden="true">§</span> Sources for this era</summary>
+      <ul id="sources-list" class="sources-list"></ul>
+    </details>
+
+    <section class="model-note">
+      <h3>How this was made</h3>
+      <p>One fixed present-day aerial vantage was rendered, then edited <em>backward</em> in time — the same
+      frame, era by era — by two frontier image models, each given identical prompts:</p>
+      <ul>
+        <li><span class="dot dot-nb"></span><strong>Nano Banana Pro</strong> — Google · <code>gemini-3-pro-image</code></li>
+        <li><span class="dot dot-fx"></span><strong>FLUX 2 [pro]</strong> — Black Forest Labs</li>
+      </ul>
+      <p class="model-note-foot">Switch models above, or pick <strong>Compare</strong> to wipe between them on the same era.</p>
+    </section>
+  </aside>
+</main>
+
+<footer class="site-footer">
+  <p id="meta-place">Santo Domingo Timescape — the mouth of the Ozama River, Dominican Republic.</p>
+  <p class="footer-note">Pre-1900 eras have no photographs; they are photoreal <em>reconstructions</em> grounded in real
+  landmarks, engravings and ecosystem references — the confidence badge marks how documented each era is.</p>
+  <p class="footer-note">A third frontier model, <strong>Microsoft MAI-Image-2.5-Pro</strong>, is a natural addition for a
+  future iteration (it supports the same image-editing method) but was in limited-preview at build time.</p>
+</footer>
+
+<script src="data/eras.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

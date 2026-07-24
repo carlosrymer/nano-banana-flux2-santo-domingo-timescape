@@ -1,0 +1,4 @@
+{"name":"nano-banana-flux2-santo-domingo-timescape-tools","private":true,"type":"module",
+"description":"Dev tooling only (image generation + QA). The shipped site is static.",
+"scripts":{"gen:anchor":"node tools/gen-anchor.mjs","gen:eras":"node tools/gen-eras.mjs","build:data":"node tools/build-data.mjs","verify":"node tools/verify.mjs"},
+"devDependencies":{"playwright":"^1.48.0"}}
