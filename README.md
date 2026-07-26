@@ -15,7 +15,7 @@ cross-era consistency from a single fixed vantage*:
 - **Nano Banana Pro** — Google, `gemini-3-pro-image` (the top of LMArena's image + editing boards)
 - **FLUX 2 [pro]** — Black Forest Labs (a 2026 photorealism leader, built around multi-reference editing)
 
-**The method (identical for both, so the comparison is fair):** we generated **one** photoreal present-day
+**The method (identical for both, so the comparison is fair):** I generated **one** photoreal present-day
 aerial *anchor* of the Ozama river mouth (grounded in real reference photographs of the Fortaleza Ozama,
 the Colonial Zone and the modern skyline), then edited that same frame **backward in time** — era by era —
 feeding each model the anchor plus an identical per-era prompt. The still-standing **Fortaleza Ozama**
@@ -39,7 +39,7 @@ thing this trial tested — *holding one vantage consistent across 12 eras* — 
   raw photoreal richness but is the looser of the two on frame-lock. Both are frontier-class; the compare
   wipe lets you judge for yourself.
 
-What surprised us: image-to-image "edit the same frame backward" **works remarkably well** for this — far
+What surprised me: image-to-image "edit the same frame backward" **works remarkably well** for this — far
 better than generating each era from scratch — and a single real-grounded anchor is enough to carry the
 geography across 600 years. Full per-model notes, prompts and the operational gotchas (Nano Banana via
 `generateContent` with `imageConfig`; FLUX's submit→poll flow and 10-minute delivery URLs; FLUX not always
@@ -93,5 +93,5 @@ GitHub Pages, serving the repo root of `main`. Enable once under **Settings → 
 `main` / `/root`**. No AWS, no backend.
 
 ---
-Part of the [AI Frontier Showcase](https://github.com/carlosrymer/ai-frontier-showcase-builds) —
-a running log of real-world builds trialing frontier AI models and frameworks as they ship.
+Part of an ongoing series of small, real-world builds trialing frontier AI models, frameworks,
+and tools as they ship.
